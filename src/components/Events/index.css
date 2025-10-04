@@ -1,0 +1,16 @@
+/* Write your CSS here */
+.container {
+  display: flex;
+}
+.event {
+  background-color: #475569;
+  color: white;
+  width: 60vw;
+  padding: 30px;
+  flex-grow: 1;
+}
+
+.ul {
+  display: flex;
+  flex-wrap: wrap;
+}

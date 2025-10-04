@@ -1,0 +1,20 @@
+/* Write your CSS here */
+.li {
+  list-style-type: none;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  margin: 15px;
+  height: 200px;
+}
+
+.dance-img {
+  width: 150px;
+  border-radius: 10px;
+}
+.btn {
+  background-color: transparent;
+  border: 0px;
+  color: white;
+}

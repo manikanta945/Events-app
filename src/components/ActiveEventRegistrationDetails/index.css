@@ -1,0 +1,46 @@
+/* Write your CSS here */
+.eventStatus {
+  width: 40vw;
+  padding: 30px;
+  display: flex;
+  justify-content: center;
+  text-align: center;
+  margin: 50px;
+}
+.container1 {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+.img-ok {
+  width: 100px;
+}
+.initial {
+  display: flex;
+  justify-content: center;
+  text-align: center;
+  margin-top: 200px;
+}
+.img-reg {
+  width: 300px;
+}
+.middle {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  margin: 40px;
+  width: 50vw;
+}
+.img-close {
+  width: 300px;
+}
+.close {
+  display: flex;
+  flex-direction: column;
+  text-align: center;
+  justify-content: center;
+  align-items: center;
+}
